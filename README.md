@@ -65,7 +65,7 @@ Manual testing of the [DummyJSON](https://dummyjson.com) Products API using Post
 <div align="center">
 
 ### 📂 Repository
-<h3><a href="https://github.com/shadot-Riyad/dummyjson-api-testing">github.com/shadot-Riyad/dummyjson-api-testing</a> </h3>
+<h5><a href="https://github.com/shadot-Riyad/dummyjson-api-testing">github.com/shadot-Riyad/dummyjson-api-testing</a> </h5>
 
 <h3 align="center">🤝 Let’s Connect</h3>
 
