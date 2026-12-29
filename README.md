@@ -62,3 +62,17 @@ Manual testing of the [DummyJSON](https://dummyjson.com) Products API using Post
 ## 👤 Tester
 
 **Shadot Hossan Riyad** · SQA learner
+<div align="center">
+
+### 📂 Repository
+<a href="https://github.com/shadot-Riyad/dummyjson-api-testing">github.com/shadot-Riyad/dummyjson-api-testing</a>
+
+## 🤝 Connect with me
+
+<a href="https://facebook.com/Shadot.Riyad"><img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/shadot-riyad7"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://shadot-riyad.github.io"><img src="https://img.icons8.com/color/48/domain.png" alt="Portfolio"></a>
+
+**Shadot Hossan Riyad**
+
+</div>
